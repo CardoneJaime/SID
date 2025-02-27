@@ -1,0 +1,598 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<jdevws:WebServiceProxy xmlns:jdevws="http://xmlns.oracle.com/jdeveloper/10130/webserviceproxy">
+   <list n="CHILD_NODES">
+      <url path="EmpleadoWebService_Service.xml"/>
+      <url path="EmpleadoWebService.wsdl"/>
+      <url path="consultardepartamentos/package-info.java"/>
+      <url path="buscarnombredependencia/package-info.java"/>
+      <url path="getadcedula/RequestGADCED.java"/>
+      <url path="getadextension/RequestGADEX.java"/>
+      <url path="getadlugar/ObjectFactory.java"/>
+      <url path="consultargerenteempleado/ObjectFactory.java"/>
+      <url path="getadextension/package-info.java"/>
+      <url path="cadenaaprobacionempleado/ResponseCAE.java"/>
+      <url path="getadextension/ResponseGADEX.java"/>
+      <url path="consultardepartamentos/ResponseCD.java"/>
+      <url path="consultarinfodepartamento/package-info.java"/>
+      <url path="buscarnombredeptoactivosinactivos/ObjectFactory.java"/>
+      <url path="buscarnombredeptoactivosinactivos/package-info.java"/>
+      <url path="getadlugar/ResponseGADLG.java"/>
+      <url path="consultarsuperintendenciasdivisionesdepto/ObjectFactory.java"/>
+      <url path="consultardepartamentos/RequestCD.java"/>
+      <url path="consultarsuperintendenciasdivisionesdepto/RequestCSDD.java"/>
+      <url path="buscarnombredeptoactivosinactivos/RequestBNDAI.java"/>
+      <url path="consultarpadreohijodepartamento/RequestCPOHD.java"/>
+      <url path="consultarjefesempleados/ResponseCJES.java"/>
+      <url path="obtenerturnosdespachotrenes/ResponseOTDT.java"/>
+      <url path="getadcedula/package-info.java"/>
+      <url path="buscarnombredependencia/ResponseBND.java"/>
+      <url path="consultalistadoempleados/RequestCLE.java"/>
+      <url path="consultarpuestoempleado/RequestCPE.java"/>
+      <url path="consultarsuperintendenciadivisionempleado/ObjectFactory.java"/>
+      <url path="consultarjefeempleado/RequestCJE.java"/>
+      <url path="getadusername/ResponseGADUN.java"/>
+      <url path="consultarjefeempleado/ResponseCJE.java"/>
+      <url path="obtenerturnosdespachotrenes/ObjectFactory.java"/>
+      <url path="consultarpadreohijodepartamento/package-info.java"/>
+      <url path="consultarpuestoempleado/ObjectFactory.java"/>
+      <url path="getademail/RequestGADEM.java"/>
+      <url path="getadusername/RequestGADUN.java"/>
+      <url path="getadgrupos/RequestGADG.java"/>
+      <url path="consultalistadoempleados/ObjectFactory.java"/>
+      <url path="obtenerdepartamento/RequestOD.java"/>
+      <url path="consultarjefeempleado/package-info.java"/>
+      <url path="cadenaaprobacionempleado/package-info.java"/>
+      <url path="EmpleadoClient.java"/>
+      <url path="consultarrespdependencia/RequestCRD.java"/>
+      <url path="consultarrespdependencia/package-info.java"/>
+      <url path="consultaintendentebussnpartn/ObjectFactory.java"/>
+      <url path="listadeptosactivosinactivos/RequestLDAI.java"/>
+      <url path="EmpleadoWebService.java"/>
+      <url path="consultarsuperintendenciadivisionempleado/package-info.java"/>
+      <url path="consultarinfobasicausuario/ResponseCIBU.java"/>
+      <url path="consultalistadoempleados/ResponseCLE.java"/>
+      <url path="consultarpuestoempleado/package-info.java"/>
+      <url path="getadcelular/ObjectFactory.java"/>
+      <url path="consultarsuperintendenciadivisionempleado/ResponseCSDE.java"/>
+      <url path="getadnombrecompleto/RequestGADNC.java"/>
+      <url path="consultarsuperintendenciadivisionempleado/RequestCSDE.java"/>
+      <url path="consultargerenteempleado/RequestCGE.java"/>
+      <url path="consultarpadreohijodepartamento/ResponseCPOHD.java"/>
+      <url path="obtenerdepartamento/ObjectFactory.java"/>
+      <url path="consultarrespdependencia/ObjectFactory.java"/>
+      <url path="consultarjefeempleado/ObjectFactory.java"/>
+      <url path="getadgrupos/ObjectFactory.java"/>
+      <url path="consultarpadreohijodepartamento/ObjectFactory.java"/>
+      <url path="buscarnombredeptoactivosinactivos/ResponseBNDAI.java"/>
+      <url path="getadlugar/RequestGADLG.java"/>
+      <url path="consultargerenteempleado/package-info.java"/>
+      <url path="consultaintendentebussnpartn/RequestCIB.java"/>
+      <url path="getadnombrecompleto/package-info.java"/>
+      <url path="consultarjefesempleados/RequestCJES.java"/>
+      <url path="obtenerdepartamento/package-info.java"/>
+      <url path="consultardepartamentos/ObjectFactory.java"/>
+      <url path="getademail/package-info.java"/>
+      <url path="consultarjefesempleados/package-info.java"/>
+      <url path="consultarinfodepartamento/ObjectFactory.java"/>
+      <url path="getadgrupos/ResponseGADG.java"/>
+      <url path="consultarinfobasicausuario/RequestCIBU.java"/>
+      <url path="getadcelular/package-info.java"/>
+      <url path="consultarsuperintendenciasdivisionesdepto/package-info.java"/>
+      <url path="getadnombrecompleto/ObjectFactory.java"/>
+      <url path="getadusername/package-info.java"/>
+      <url path="getademail/ObjectFactory.java"/>
+      <url path="cadenaaprobacionempleado/ObjectFactory.java"/>
+      <url path="buscarnombredependencia/ObjectFactory.java"/>
+      <url path="EmpleadoWebService_Service.java"/>
+      <url path="getadusername/ObjectFactory.java"/>
+      <url path="consultarpuestoempleado/ResponseCPE.java"/>
+      <url path="cadenaaprobacionempleado/RequestCAE.java"/>
+      <url path="consultalistadoempleados/package-info.java"/>
+      <url path="consultarinfodepartamento/ResponseCID.java"/>
+      <url path="consultaintendentebussnpartn/ResponseCIB.java"/>
+      <url path="buscarnombredependencia/RequestBND.java"/>
+      <url path="getadcedula/ResponseGADCED.java"/>
+      <url path="consultarrespdependencia/ResponseCRD.java"/>
+      <url path="obtenerturnosdespachotrenes/package-info.java"/>
+      <url path="consultarinfobasicausuario/ObjectFactory.java"/>
+      <url path="consultaintendentebussnpartn/package-info.java"/>
+      <url path="listadeptosactivosinactivos/ObjectFactory.java"/>
+      <url path="getadnombrecompleto/ResponseGADNC.java"/>
+      <url path="getadgrupos/package-info.java"/>
+      <url path="consultarinfobasicausuario/package-info.java"/>
+      <url path="getadcedula/ObjectFactory.java"/>
+      <url path="listadeptosactivosinactivos/ResponseLDAI.java"/>
+      <url path="getadlugar/package-info.java"/>
+      <url path="consultarinfodepartamento/RequestCID.java"/>
+      <url path="obtenerturnosdespachotrenes/RequestOTDT.java"/>
+      <url path="getadcelular/ResponseGADCEL.java"/>
+      <url path="getadextension/ObjectFactory.java"/>
+      <url path="getademail/ResponseGADEM.java"/>
+      <url path="consultarsuperintendenciasdivisionesdepto/ResponseCSDD.java"/>
+      <url path="consultargerenteempleado/ResponseCGE.java"/>
+      <url path="obtenerdepartamento/ResponseOD.java"/>
+      <url path="getadcelular/RequestGADCEL.java"/>
+      <url path="consultarjefesempleados/ObjectFactory.java"/>
+      <url path="listadeptosactivosinactivos/package-info.java"/>
+   </list>
+   <hash n="DATA_MODEL">
+      <value n="ATTACHMENT_ENCODING" v="MIME"/>
+      <list n="LOCAL_FILES"/>
+      <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.WebServiceProxy"/>
+      <url n="ORACLE_WEBSERVICES_XML" path="EmpleadoWebService_Service.xml"/>
+      <hash n="PROPERTY_GROUPS">
+         <hash n="WSDL_TO_JAVA_PROPERTIES">
+            <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.java.WSDLToJavaProperties"/>
+         </hash>
+      </hash>
+      <value n="PROXY_ASYNC_METHODS" v="FOR_ENABLED"/>
+      <list n="PROXY_CLIENTS">
+         <url path="EmpleadoClient.java"/>
+      </list>
+      <value n="PROXY_MAPPING_URL"/>
+      <url n="PROXY_ORIGINAL_WSDL_URL" protocol="https" host="lmnsoa02" port="8111" path="/EmpleadoBPMWS/Empleado" query="WSDL"/>
+      <hash n="PROXY_PORTS">
+         <hash n="Empleado">
+            <value n="ACCESSES_DOC_WRAPPPED" v="true"/>
+            <value n="ACCESSES_RPC_ENCODED" v="false"/>
+            <value n="CLASS_NAME" v="empleadobpmws.EmpleadoWebService"/>
+            <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyPort"/>
+            <value n="NAME" v="Empleado"/>
+            <hash n="OPERATIONS">
+               <hash n="buscarNombreDependencia">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="buscarNombreDeptoActivosInactivos">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="cadenaAprobacionEmpleado">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="consultaIntendenteBussnpartn">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="consultaListadoEmpleados">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="consultarDepartamentos">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="consultarGerenteEmpleado">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="consultarInfoBasicaUsuario">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="consultarInfoDepartamento">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="consultarJefeEmpleado">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="consultarJefesEmpleados">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="consultarPadreoHijoDepartamento">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="consultarPuestoEmpleado">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="consultarRespDependencia">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="consultarSuperintendenciaDivisionEmpleado">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="consultarSuperintendenciasDivisionesDepto">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="getADCedula">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="getADCelular">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="getADEmail">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="getADExtension">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="getADGrupos">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="getADLugar">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="getADNombreCompleto">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="getADUsername">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="listaDeptosActivosInactivos">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="obtenerDepartamento">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+               <hash n="obtenerTurnosDespachoTrenes">
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.ProxyOperation"/>
+                  <hash n="PROPERTY_GROUPS"/>
+               </hash>
+            </hash>
+            <hash n="PROPERTY_GROUPS">
+               <hash n="WS_POLICY">
+                  <value n="addressing"/>
+                  <hash n="GLOBAL_CONFIG_PROPERTIES"/>
+                  <list n="management"/>
+                  <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.policy.PolicyClientModel"/>
+                  <value n="mtom"/>
+                  <hash n="POLICY_OVERRIDE_PROPERTIES"/>
+                  <list n="security">
+                     <string v="oracle/wss_username_token_client_policy"/>
+                  </list>
+                  <list n="wsconfig"/>
+                  <value n="wsrm"/>
+                  <hash n="wss_username_token_client_policy"/>
+               </hash>
+            </hash>
+            <url n="PROXY_ORIGINAL_PORT_ENDPOINT" protocol="https" host="lmnsoa02" port="8111" path="/EmpleadoBPMWS/Empleado"/>
+         </hash>
+      </hash>
+      <value n="PROXY_SERVICE_NAME" v="EmpleadoWebService"/>
+      <value n="PROXY_SERVICE_NAMESPACE" v="http://empleadobpmws/"/>
+      <url n="PROXY_TARGET_PROJECT" path="../../SID.jpr"/>
+      <list n="PROXY_WSDL_IMPORT_LIST"/>
+      <url n="PROXY_WSDL_URL" path="EmpleadoWebService.wsdl"/>
+      <hash n="REFERENCED_WEBSERVICE">
+         <list n="BD_">
+            <hash>
+               <value n="BOUND_PORT_TYPE" v="{http://empleadobpmws/}EmpleadoWebService"/>
+               <value n="DEFAULT_NAME" v="false"/>
+               <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPBinding"/>
+               <value n="NAME" v="{http://empleadobpmws/}EmpleadoWebServiceSoapHttp"/>
+               <list n="OP_BINDINGS">
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.buscarnombredependencia.ResponseBND.buscarNombreDependencia.empleadobpmws.buscarnombredependencia.RequestBND"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.buscarnombredeptoactivosinactivos.ResponseBNDAI.buscarNombreDeptoActivosInactivos.empleadobpmws.buscarnombredeptoactivosinactivos.RequestBNDAI"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.cadenaaprobacionempleado.ResponseCAE.cadenaAprobacionEmpleado.empleadobpmws.cadenaaprobacionempleado.RequestCAE"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.consultaintendentebussnpartn.ResponseCIB.consultaIntendenteBussnpartn.empleadobpmws.consultaintendentebussnpartn.RequestCIB"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.consultalistadoempleados.ResponseCLE.consultaListadoEmpleados.empleadobpmws.consultalistadoempleados.RequestCLE"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.consultardepartamentos.ResponseCD.consultarDepartamentos.empleadobpmws.consultardepartamentos.RequestCD"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.consultargerenteempleado.ResponseCGE.consultarGerenteEmpleado.empleadobpmws.consultargerenteempleado.RequestCGE"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.consultarinfobasicausuario.ResponseCIBU.consultarInfoBasicaUsuario.empleadobpmws.consultarinfobasicausuario.RequestCIBU"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.consultarinfodepartamento.ResponseCID.consultarInfoDepartamento.empleadobpmws.consultarinfodepartamento.RequestCID"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.consultarjefeempleado.ResponseCJE.consultarJefeEmpleado.empleadobpmws.consultarjefeempleado.RequestCJE"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.consultarjefesempleados.ResponseCJES.consultarJefesEmpleados.empleadobpmws.consultarjefesempleados.RequestCJES"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.consultarpadreohijodepartamento.ResponseCPOHD.consultarPadreoHijoDepartamento.empleadobpmws.consultarpadreohijodepartamento.RequestCPOHD"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.consultarpuestoempleado.ResponseCPE.consultarPuestoEmpleado.empleadobpmws.consultarpuestoempleado.RequestCPE"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.consultarrespdependencia.ResponseCRD.consultarRespDependencia.empleadobpmws.consultarrespdependencia.RequestCRD"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.consultarsuperintendenciadivisionempleado.ResponseCSDE.consultarSuperintendenciaDivisionEmpleado.empleadobpmws.consultarsuperintendenciadivisionempleado.RequestCSDE"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.consultarsuperintendenciasdivisionesdepto.ResponseCSDD.consultarSuperintendenciasDivisionesDepto.empleadobpmws.consultarsuperintendenciasdivisionesdepto.RequestCSDD"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.getadcedula.ResponseGADCED.getADCedula.empleadobpmws.getadcedula.RequestGADCED"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.getadcelular.ResponseGADCEL.getADCelular.empleadobpmws.getadcelular.RequestGADCEL"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.getademail.ResponseGADEM.getADEmail.empleadobpmws.getademail.RequestGADEM"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.getadextension.ResponseGADEX.getADExtension.empleadobpmws.getadextension.RequestGADEX"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.getadlugar.ResponseGADLG.getADLugar.empleadobpmws.getadlugar.RequestGADLG"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.getadnombrecompleto.ResponseGADNC.getADNombreCompleto.empleadobpmws.getadnombrecompleto.RequestGADNC"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.getadusername.ResponseGADUN.getADUsername.empleadobpmws.getadusername.RequestGADUN"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.listadeptosactivosinactivos.ResponseLDAI.listaDeptosActivosInactivos.empleadobpmws.listadeptosactivosinactivos.RequestLDAI"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.obtenerdepartamento.ResponseOD.obtenerDepartamento.empleadobpmws.obtenerdepartamento.RequestOD"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.getadgrupos.ResponseGADG.getADGrupos.empleadobpmws.getadgrupos.RequestGADG"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="BOUND_OPERATION" v="empleadobpmws.obtenerturnosdespachotrenes.ResponseOTDT.obtenerTurnosDespachoTrenes.empleadobpmws.obtenerturnosdespachotrenes.RequestOTDT"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPOperationBinding"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+               </list>
+               <hash n="PROPERTY_GROUPS"/>
+            </hash>
+         </list>
+         <list n="BINDING_FILES"/>
+         <value n="GUID" v="043d3de5-0195-1000-8001-0a396807f607"/>
+         <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.proxy.WebServiceProxy$ProxyJavaWebService"/>
+         <list n="PO_">
+            <hash>
+               <value n="DEFAULT_NAME" v="false"/>
+               <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.SOAPPort"/>
+               <value n="NAME" v="Empleado"/>
+               <value n="PORT_BINDING_NAME" v="{http://empleadobpmws/}EmpleadoWebServiceSoapHttp"/>
+               <list n="PORT_OPS">
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.buscarnombredependencia.ResponseBND.buscarNombreDependencia.empleadobpmws.buscarnombredependencia.RequestBND"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.buscarnombredeptoactivosinactivos.ResponseBNDAI.buscarNombreDeptoActivosInactivos.empleadobpmws.buscarnombredeptoactivosinactivos.RequestBNDAI"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.cadenaaprobacionempleado.ResponseCAE.cadenaAprobacionEmpleado.empleadobpmws.cadenaaprobacionempleado.RequestCAE"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.consultaintendentebussnpartn.ResponseCIB.consultaIntendenteBussnpartn.empleadobpmws.consultaintendentebussnpartn.RequestCIB"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.consultalistadoempleados.ResponseCLE.consultaListadoEmpleados.empleadobpmws.consultalistadoempleados.RequestCLE"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.consultardepartamentos.ResponseCD.consultarDepartamentos.empleadobpmws.consultardepartamentos.RequestCD"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.consultargerenteempleado.ResponseCGE.consultarGerenteEmpleado.empleadobpmws.consultargerenteempleado.RequestCGE"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.consultarinfobasicausuario.ResponseCIBU.consultarInfoBasicaUsuario.empleadobpmws.consultarinfobasicausuario.RequestCIBU"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.consultarinfodepartamento.ResponseCID.consultarInfoDepartamento.empleadobpmws.consultarinfodepartamento.RequestCID"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.consultarjefeempleado.ResponseCJE.consultarJefeEmpleado.empleadobpmws.consultarjefeempleado.RequestCJE"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.consultarjefesempleados.ResponseCJES.consultarJefesEmpleados.empleadobpmws.consultarjefesempleados.RequestCJES"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.consultarpadreohijodepartamento.ResponseCPOHD.consultarPadreoHijoDepartamento.empleadobpmws.consultarpadreohijodepartamento.RequestCPOHD"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.consultarpuestoempleado.ResponseCPE.consultarPuestoEmpleado.empleadobpmws.consultarpuestoempleado.RequestCPE"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.consultarrespdependencia.ResponseCRD.consultarRespDependencia.empleadobpmws.consultarrespdependencia.RequestCRD"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.consultarsuperintendenciadivisionempleado.ResponseCSDE.consultarSuperintendenciaDivisionEmpleado.empleadobpmws.consultarsuperintendenciadivisionempleado.RequestCSDE"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.consultarsuperintendenciasdivisionesdepto.ResponseCSDD.consultarSuperintendenciasDivisionesDepto.empleadobpmws.consultarsuperintendenciasdivisionesdepto.RequestCSDD"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.getadcedula.ResponseGADCED.getADCedula.empleadobpmws.getadcedula.RequestGADCED"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.getadcelular.ResponseGADCEL.getADCelular.empleadobpmws.getadcelular.RequestGADCEL"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.getademail.ResponseGADEM.getADEmail.empleadobpmws.getademail.RequestGADEM"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.getadextension.ResponseGADEX.getADExtension.empleadobpmws.getadextension.RequestGADEX"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.getadlugar.ResponseGADLG.getADLugar.empleadobpmws.getadlugar.RequestGADLG"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.getadnombrecompleto.ResponseGADNC.getADNombreCompleto.empleadobpmws.getadnombrecompleto.RequestGADNC"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.getadusername.ResponseGADUN.getADUsername.empleadobpmws.getadusername.RequestGADUN"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.listadeptosactivosinactivos.ResponseLDAI.listaDeptosActivosInactivos.empleadobpmws.listadeptosactivosinactivos.RequestLDAI"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.obtenerdepartamento.ResponseOD.obtenerDepartamento.empleadobpmws.obtenerdepartamento.RequestOD"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.getadgrupos.ResponseGADG.getADGrupos.empleadobpmws.getadgrupos.RequestGADG"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+                  <hash>
+                     <value n="EXPOSED_BD_OPERATION" v="empleadobpmws.obtenerturnosdespachotrenes.ResponseOTDT.obtenerTurnosDespachoTrenes.empleadobpmws.obtenerturnosdespachotrenes.RequestOTDT"/>
+                     <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.PortOperation"/>
+                     <hash n="PROPERTY_GROUPS"/>
+                  </hash>
+               </list>
+               <hash n="PROPERTY_GROUPS"/>
+               <url n="URL" protocol="https" host="lmnsoa02" port="8111" path="/EmpleadoBPMWS/Empleado"/>
+            </hash>
+         </list>
+         <hash n="PROPERTY_GROUPS">
+            <hash n="WSDL_TO_JAVA_PROPERTIES">
+               <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.java.WSDLToJavaProperties"/>
+            </hash>
+         </hash>
+         <list n="PT_">
+            <hash>
+               <value n="AUTO_SERVICE_INTERFACE"/>
+               <value n="DEFAULT_NAME" v="false"/>
+               <value n="MODEL_CLASS" v="oracle.jdeveloper.webservices.model.java.JavaPortType"/>
+               <value n="NAME" v="{http://empleadobpmws/}EmpleadoWebService"/>
+               <hash n="PROPERTY_GROUPS"/>
+               <value n="PT_CLASS" v="empleadobpmws.EmpleadoWebServiceImpl"/>
+               <value n="PT_SERVICE_INTERFACE" v="empleadobpmws.EmpleadoWebService"/>
+               <value n="PT_TOP_DOWN_GENERATED_SEI_NAME" v="empleadobpmws.EmpleadoWebService"/>
+            </hash>
+         </list>
+         <url n="TARGET_PROJECT" path="../../SID.jpr"/>
+         <value n="WS_ORIG_GEN_DIRECTION" v="TOP_DOWN"/>
+         <value n="WS_TARGET_NAMESPACE" v="http://empleadobpmws/"/>
+         <value n="WS_URI" v="EmpleadoWebService"/>
+         <url n="WS_WSDL_FILE" path="EmpleadoWebService.wsdl"/>
+      </hash>
+      <value n="SERVICE_ASYNC" v="false"/>
+      <value n="USE_WSDL_LOCATION" v="true"/>
+   </hash>
+</jdevws:WebServiceProxy>

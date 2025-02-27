@@ -1,0 +1,1374 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<definitions xmlns="http://schemas.xmlsoap.org/wsdl/" xmlns:buscarNombreDependencia="http://empleadobpmws/buscarNombreDependencia" xmlns:buscarNombreDeptoActivosInactivos="http://empleadobpmws/buscarNombreDeptoActivosInactivos" xmlns:cadenaAprobacionEmpleado="http://empleadobpmws/cadenaAprobacionEmpleado" xmlns:consultaIntendenteBussnpartn="http://empleadobpmws/consultaIntendenteBussnpartn" xmlns:consultaListadoEmpleados="http://empleadobpmws/consultaListadoEmpleados" xmlns:consultarDepartamentos="http://empleadobpmws/consultarDepartamentos" xmlns:consultarGerenteEmpleado="http://empleadobpmws/consultarGerenteEmpleado" xmlns:consultarInfoBasicaUsuario="http://empleadobpmws/consultarInfoBasicaUsuario" xmlns:consultarInfoDepartamento="http://empleadobpmws/consultarInfoDepartamento" xmlns:consultarJefeEmpleado="http://empleadobpmws/consultarJefeEmpleado" xmlns:consultarJefesEmpleados="http://empleadobpmws/consultarJefesEmpleados" xmlns:consultarPadreoHijoDepartamento="http://empleadobpmws/consultarPadreoHijoDepartamento" xmlns:consultarPuestoEmpleado="http://empleadobpmws/consultarPuestoEmpleado" xmlns:consultarRespDependencia="http://empleadobpmws/consultarRespDependencia" xmlns:consultarSuperintendenciaDivisionEmpleado="http://empleadobpmws/consultarSuperintendenciaDivisionEmpleado" xmlns:consultarSuperintendenciasDivisionesDepto="http://empleadobpmws/consultarSuperintendenciasDivisionesDepto" xmlns:getADCedula="http://empleadobpmws/getADCedula" xmlns:getADCelular="http://empleadobpmws/getADCelular" xmlns:getADEmail="http://empleadobpmws/getADEmail" xmlns:getADExtension="http://empleadobpmws/getADExtension" xmlns:getADGrupos="http://empleadobpmws/getADGrupos" xmlns:getADLugar="http://empleadobpmws/getADLugar" xmlns:getADNombreCompleto="http://empleadobpmws/getADNombreCompleto" xmlns:getADUsername="http://empleadobpmws/getADUsername" xmlns:listaDeptosActivosInactivos="http://empleadobpmws/listaDeptosActivosInactivos" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:obtenerDepartamento="http://empleadobpmws/obtenerDepartamento" xmlns:obtenerTurnosDespachoTrenes="http://empleadobpmws/obtenerTurnosDespachoTrenes" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:tns="http://empleadobpmws/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="EmpleadoWSWebServiceService" targetNamespace="http://empleadobpmws/">
+  <wsp:Policy xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" wsu:Id="wss_username_token_service_policy">
+    <sp:SupportingTokens xmlns:sp="http://schemas.xmlsoap.org/ws/2005/07/securitypolicy">
+      <wsp:Policy>
+        <sp:UsernameToken sp:IncludeToken="http://schemas.xmlsoap.org/ws/2005/07/securitypolicy/IncludeToken/AlwaysToRecipient">
+          <wsp:Policy>
+            <sp:WssUsernameToken10/>
+          </wsp:Policy>
+        </sp:UsernameToken>
+      </wsp:Policy>
+    </sp:SupportingTokens>
+  </wsp:Policy>
+  <types>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/buscarNombreDependencia">
+      <element name="requestBND">
+        <complexType>
+          <sequence>
+            <element name="scodigodependencia" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseBND">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="dependencia">
+              <complexType>
+                <sequence>
+                  <element name="scodigodependencia" type="string"/>
+                  <element name="sdescripcion" type="string"/>
+                  <element name="bactivo" type="boolean"/>
+                </sequence>
+              </complexType>
+            </element>
+            <element minOccurs="0" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/buscarNombreDeptoActivosInactivos">
+      <element name="requestBNDAI">
+        <complexType>
+          <sequence>
+            <element name="scodigodepartamento" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseBNDAI">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="departamento">
+              <complexType>
+                <sequence>
+                  <element name="snombre" type="string"/>
+                  <element name="bactivo" type="boolean"/>
+                </sequence>
+              </complexType>
+            </element>
+            <element minOccurs="0" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/cadenaAprobacionEmpleado">
+      <element name="requestCAE">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="scedulaempleado" type="string"/>
+            <element minOccurs="0" name="susername" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseCAE">
+        <complexType>
+          <sequence>
+            <element maxOccurs="unbounded" minOccurs="0" name="jefe">
+              <complexType>
+                <sequence>
+                  <element minOccurs="0" name="susername" type="string"/>
+                  <element name="scedula" type="string"/>
+                  <element name="snombrecompleto" type="string"/>
+                  <element name="scodcargo" type="string"/>
+                  <element name="sdesccargo" type="string"/>
+                  <element name="scoddivision" type="string"/>
+                  <element name="sdescdivision" type="string"/>
+                  <element name="scoddepartamento" type="string"/>
+                  <element name="sdescripciondepartamento" type="string"/>
+                  <element name="semail" type="string"/>
+                  <element name="sjobfamily" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+            <element minOccurs="0" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="int"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/consultaIntendenteBussnpartn">
+      <element name="requestCIB">
+        <complexType>
+          <sequence>
+            <element name="scedulaempleado" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseCIB">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="data">
+              <complexType>
+                <sequence>
+                  <element name="sidsuperintendente" type="string"/>
+                  <element name="sidbusinesspartner" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+            <element minOccurs="0" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="int"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/consultaListadoEmpleados">
+      <element name="requestCLE">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="snombreempleadoparcial" type="string"/>
+            <element minOccurs="0" name="scedulaempleado" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseCLE">
+        <complexType>
+          <sequence>
+            <element maxOccurs="unbounded" minOccurs="0" name="empleado">
+              <complexType>
+                <sequence>
+                  <element name="snombrecompleto" type="string"/>
+                  <element name="lcedula" type="long"/>
+                  <element name="scoddepartamento" type="string"/>
+                  <element name="sdescripciondepartamento" type="string"/>
+                  <element name="ssuperintendenciadivision" type="string"/>
+                  <element name="sgrupo" type="string"/>
+                  <element name="sseccion" type="string"/>
+                  <element name="srol" type="string"/>
+                  <element name="scargo" type="string"/>
+                  <element name="semail" type="string"/>
+                  <element name="sextension" type="string"/>
+                  <element name="suserid" type="string"/>
+                  <element minOccurs="0" name="stelefono" type="string"/>
+                  <element minOccurs="0" name="slugar" type="string"/>
+                  <element minOccurs="0" name="sccosto" type="string"/>
+                  <element minOccurs="0" name="stipocontrato" type="string"/>
+                  <element minOccurs="0" name="sjobfamily" type="string"/>
+                  <element minOccurs="0" name="snumeroarchivo" type="string"/>
+                  <element minOccurs="0" name="sciudadresidencia" type="string"/>
+                  <element minOccurs="0" name="scodsindicato" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+            <element minOccurs="0" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="int"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/consultarDepartamentos">
+      <element name="requestCD">
+        <complexType>
+          <sequence>
+            <element name="bextendido" type="boolean"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseCD">
+        <complexType>
+          <sequence>
+            <element maxOccurs="unbounded" minOccurs="0" name="departamento">
+              <complexType>
+                <sequence>
+                  <element minOccurs="0" name="scoddepartamentopeoplesoft" type="string"/>
+                  <element minOccurs="0" name="sdescripciondepartamento" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+            <element name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/consultarGerenteEmpleado">
+      <element name="requestCGE">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="scedulaempleado" type="string"/>
+            <element minOccurs="0" name="scoddepartamento" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseCGE">
+        <complexType>
+          <sequence>
+            <element name="data">
+              <complexType>
+                <sequence>
+                  <element minOccurs="0" name="scedulagerente" type="string"/>
+                  <element minOccurs="0" name="susername" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+            <element maxOccurs="1" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/consultarInfoBasicaUsuario">
+      <element name="requestCIBU">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="scedula" type="string"/>
+            <element minOccurs="0" name="suser" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseCIBU">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="empleado">
+              <complexType>
+                <sequence>
+                  <element minOccurs="0" name="snombrecompleto" type="string"/>
+                  <element minOccurs="0" name="semail" type="string"/>
+                  <element minOccurs="0" name="slugar" type="string"/>
+                  <element minOccurs="0" name="scedula" type="string"/>
+                  <element minOccurs="0" name="scelular" type="string"/>
+                  <element minOccurs="0" name="sextension" type="string"/>
+                  <element minOccurs="0" name="sdepartamento" type="string"/>
+                  <element minOccurs="0" name="sempleado" type="string"/>
+                  <element minOccurs="0" name="scargo" type="string"/>
+                  <element minOccurs="0" name="sdescripcion" type="string"/>
+                  <element minOccurs="0" name="suserid" type="string"/>
+                  <element minOccurs="0" name="scentrocosto" type="string"/>
+                  <element minOccurs="0" name="srol" type="string"/>
+                  <element minOccurs="0" name="sjobfamily" type="string"/>
+                  <element minOccurs="0" name="sdivision" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+            <element minOccurs="0" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/consultarInfoDepartamento">
+      <element name="requestCID">
+        <complexType>
+          <sequence>
+            <element name="siddepartamento" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseCID">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="departamento">
+              <complexType>
+                <sequence>
+                  <element name="siddepartamento" type="string"/>
+                  <element name="sdescripcion" type="string"/>
+                  <element name="sjefedepartamento" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+            <element minOccurs="0" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/consultarJefeEmpleado">
+      <element name="requestCJE">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="susuariored" type="string"/>
+            <element minOccurs="0" name="scedula" type="long"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseCJE">
+        <complexType>
+          <sequence>
+            <element name="data">
+              <complexType>
+                <sequence>
+                  <element minOccurs="0" name="scedulajefedirecto" type="string"/>
+                  <element minOccurs="0" name="sroljefedirecto" type="string"/>
+                  <element minOccurs="0" name="snombrejefedirecto" type="string"/>
+                  <element minOccurs="0" name="srolempleado" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+            <element name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/consultarJefesEmpleados">
+      <element name="requestCJES">
+        <complexType>
+          <sequence>
+            <element name="scedula" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseCJES">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="scodigo" type="string"/>
+            <element minOccurs="0" name="snombre" type="string"/>
+            <element minOccurs="0" name="sdepartamentogerencia" type="string"/>
+            <element minOccurs="0" name="sgerencia" type="string"/>
+            <element minOccurs="0" name="sdivision" type="string"/>
+            <element minOccurs="0" name="sjefedivision" type="string"/>
+            <element minOccurs="0" name="scedulasupdte" type="string"/>
+            <element minOccurs="0" name="scedulagerente" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/consultarPadreoHijoDepartamento">
+      <element name="requestCPOHD">
+        <complexType>
+          <sequence>
+            <element name="siddepartamento" type="string"/>
+            <element name="bpadre" type="boolean"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseCPOHD">
+        <complexType>
+          <sequence>
+            <element maxOccurs="unbounded" minOccurs="0" name="departamento">
+              <complexType>
+                <sequence>
+                  <element name="siddepartamento" type="string"/>
+                  <element name="snivel" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+            <element minOccurs="0" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/consultarPuestoEmpleado">
+      <element name="requestCPE">
+        <complexType>
+          <sequence>
+            <element name="scedula" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseCPE">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="empleado">
+              <complexType>
+                <sequence>
+                  <element name="scodigopuesto" type="string"/>
+                  <element name="sdescripcion" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+            <element minOccurs="0" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/consultarRespDependencia">
+      <element name="requestCRD">
+        <complexType>
+          <sequence>
+            <element name="sdependencia" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseCRD">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="dependencia">
+              <complexType>
+                <sequence>
+                  <element minOccurs="0" name="sdocumento" type="string"/>
+                  <element minOccurs="0" name="snombre" type="string"/>
+                  <element minOccurs="0" name="semail" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+            <element name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/consultarSuperintendenciaDivisionEmpleado">
+      <element name="requestCSDE">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="scedula" type="string"/>
+            <element minOccurs="0" name="suser" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseCSDE">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="departamento">
+              <complexType>
+                <sequence>
+                  <element name="siddepartamento" type="string"/>
+                  <element name="sdescripcion" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+            <element minOccurs="0" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/consultarSuperintendenciasDivisionesDepto">
+      <element name="requestCSDD">
+        <complexType>
+          <sequence>
+            <element name="scodigodepartamento" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseCSDD">
+        <complexType>
+          <sequence>
+            <element maxOccurs="unbounded" minOccurs="0" name="superintendenciasdivisiones">
+              <complexType>
+                <sequence>
+                  <element name="scodigo" type="string"/>
+                  <element name="snombre" type="string"/>
+                  <element name="bactivo" type="boolean"/>
+                </sequence>
+              </complexType>
+            </element>
+            <element minOccurs="0" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/getADCedula">
+      <element name="requestGADCED">
+        <complexType>
+          <sequence>
+            <element name="suser" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseGADCED">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="scedula" type="long"/>
+            <element maxOccurs="1" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/getADCelular">
+      <element name="requestGADCEL">
+        <complexType>
+          <sequence>
+            <element name="suser" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseGADCEL">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="scelular" type="long"/>
+            <element maxOccurs="1" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/getADEmail">
+      <element name="requestGADEM">
+        <complexType>
+          <sequence>
+            <element name="suser" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseGADEM">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="semail" type="string"/>
+            <element maxOccurs="1" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/getADExtension">
+      <element name="requestGADEX">
+        <complexType>
+          <sequence>
+            <element name="suser" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseGADEX">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="sextension" type="long"/>
+            <element maxOccurs="1" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/getADLugar">
+      <element name="requestGADLG">
+        <complexType>
+          <sequence>
+            <element name="suser" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseGADLG">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="slugar" type="string"/>
+            <element maxOccurs="1" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/getADNombreCompleto">
+      <element name="requestGADNC">
+        <complexType>
+          <sequence>
+            <element name="suser" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseGADNC">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="snombrecompleto" type="string"/>
+            <element maxOccurs="1" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/getADUsername">
+      <element name="requestGADUN">
+        <complexType>
+          <sequence>
+            <element name="scedula" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseGADUN">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="suser" type="string"/>
+            <element maxOccurs="1" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/listaDeptosActivosInactivos">
+      <element name="requestLDAI">
+        <complexType/>
+      </element>
+      <element name="responseLDAI">
+        <complexType>
+          <sequence>
+            <element maxOccurs="unbounded" minOccurs="0" name="departamento">
+              <complexType>
+                <sequence>
+                  <element name="scodigo" type="string"/>
+                  <element name="snombre" type="string"/>
+                  <element name="bactivo" type="boolean"/>
+                </sequence>
+              </complexType>
+            </element>
+            <element minOccurs="0" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/obtenerDepartamento">
+      <element name="requestOD">
+        <complexType>
+          <sequence>
+            <element name="scedula" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseOD">
+        <complexType>
+          <sequence>
+            <element minOccurs="0" name="departamento">
+              <complexType>
+                <sequence>
+                  <element minOccurs="0" name="scodigodepartamento" type="string"/>
+                  <element minOccurs="0" name="sdescripcion" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+            <element name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/getADGrupos">
+      <element name="requestGADG">
+        <complexType>
+          <sequence>
+            <element name="semplid" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseGADG">
+        <complexType>
+          <sequence>
+            <element maxOccurs="unbounded" minOccurs="0" name="sgrupos" type="string"/>
+            <element name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="int"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" targetNamespace="http://empleadobpmws/obtenerTurnosDespachoTrenes">
+      <element name="requestOTDT">
+        <complexType>
+          <sequence>
+            <element maxOccurs="unbounded" minOccurs="0" name="semplid" type="string"/>
+            <element minOccurs="0" name="sdependencia" type="string"/>
+            <element name="sfechadesde" type="string"/>
+            <element name="sfechahasta" type="string"/>
+          </sequence>
+        </complexType>
+      </element>
+      <element name="responseOTDT">
+        <complexType>
+          <sequence>
+            <element maxOccurs="unbounded" minOccurs="0" name="turnos">
+              <complexType>
+                <sequence>
+                  <element name="semplid" type="string"/>
+                  <element name="semplname" type="string"/>
+                  <element name="sidjornada" type="string"/>
+                  <element name="sfechadesde" type="string"/>
+                  <element name="shoradesde" type="string"/>
+                  <element name="sfechahasta" type="string"/>
+                  <element name="shorahasta" type="string"/>
+                  <element name="scodigonovedad" type="string"/>
+                  <element name="scodigoturno" type="string"/>
+                  <element name="sdescripcionturno" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+            <element name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="int"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+  </types>
+  <message name="requestBND">
+    <part name="payload" element="buscarNombreDependencia:requestBND"/>
+  </message>
+  <message name="responseBND">
+    <part name="payload" element="buscarNombreDependencia:responseBND"/>
+  </message>
+  <message name="requestBNDAI">
+    <part name="payload" element="buscarNombreDeptoActivosInactivos:requestBNDAI"/>
+  </message>
+  <message name="responseBNDAI">
+    <part name="payload" element="buscarNombreDeptoActivosInactivos:responseBNDAI"/>
+  </message>
+  <message name="requestCAE">
+    <part name="payload" element="cadenaAprobacionEmpleado:requestCAE"/>
+  </message>
+  <message name="responseCAE">
+    <part name="payload" element="cadenaAprobacionEmpleado:responseCAE"/>
+  </message>
+  <message name="requestCIB">
+    <part name="payload" element="consultaIntendenteBussnpartn:requestCIB"/>
+  </message>
+  <message name="responseCIB">
+    <part name="payload" element="consultaIntendenteBussnpartn:responseCIB"/>
+  </message>
+  <message name="requestCLE">
+    <part name="payload" element="consultaListadoEmpleados:requestCLE"/>
+  </message>
+  <message name="responseCLE">
+    <part name="payload" element="consultaListadoEmpleados:responseCLE"/>
+  </message>
+  <message name="requestCD">
+    <part name="payload" element="consultarDepartamentos:requestCD"/>
+  </message>
+  <message name="responseCD">
+    <part name="payload" element="consultarDepartamentos:responseCD"/>
+  </message>
+  <message name="requestCGE">
+    <part name="payload" element="consultarGerenteEmpleado:requestCGE"/>
+  </message>
+  <message name="responseCGE">
+    <part name="payload" element="consultarGerenteEmpleado:responseCGE"/>
+  </message>
+  <message name="requestCIBU">
+    <part name="payload" element="consultarInfoBasicaUsuario:requestCIBU"/>
+  </message>
+  <message name="responseCIBU">
+    <part name="payload" element="consultarInfoBasicaUsuario:responseCIBU"/>
+  </message>
+  <message name="requestCID">
+    <part name="payload" element="consultarInfoDepartamento:requestCID"/>
+  </message>
+  <message name="responseCID">
+    <part name="payload" element="consultarInfoDepartamento:responseCID"/>
+  </message>
+  <message name="requestCJE">
+    <part name="payload" element="consultarJefeEmpleado:requestCJE"/>
+  </message>
+  <message name="responseCJE">
+    <part name="payload" element="consultarJefeEmpleado:responseCJE"/>
+  </message>
+  <message name="requestCJES">
+    <part name="payload" element="consultarJefesEmpleados:requestCJES"/>
+  </message>
+  <message name="responseCJES">
+    <part name="payload" element="consultarJefesEmpleados:responseCJES"/>
+  </message>
+  <message name="requestCPOHD">
+    <part name="payload" element="consultarPadreoHijoDepartamento:requestCPOHD"/>
+  </message>
+  <message name="responseCPOHD">
+    <part name="payload" element="consultarPadreoHijoDepartamento:responseCPOHD"/>
+  </message>
+  <message name="requestCPE">
+    <part name="payload" element="consultarPuestoEmpleado:requestCPE"/>
+  </message>
+  <message name="responseCPE">
+    <part name="payload" element="consultarPuestoEmpleado:responseCPE"/>
+  </message>
+  <message name="requestCRD">
+    <part name="payload" element="consultarRespDependencia:requestCRD"/>
+  </message>
+  <message name="responseCRD">
+    <part name="payload" element="consultarRespDependencia:responseCRD"/>
+  </message>
+  <message name="requestCSDE">
+    <part name="payload" element="consultarSuperintendenciaDivisionEmpleado:requestCSDE"/>
+  </message>
+  <message name="responseCSDE">
+    <part name="payload" element="consultarSuperintendenciaDivisionEmpleado:responseCSDE"/>
+  </message>
+  <message name="requestCSDD">
+    <part name="payload" element="consultarSuperintendenciasDivisionesDepto:requestCSDD"/>
+  </message>
+  <message name="responseCSDD">
+    <part name="payload" element="consultarSuperintendenciasDivisionesDepto:responseCSDD"/>
+  </message>
+  <message name="requestGADCED">
+    <part name="payload" element="getADCedula:requestGADCED"/>
+  </message>
+  <message name="responseGADCED">
+    <part name="payload" element="getADCedula:responseGADCED"/>
+  </message>
+  <message name="requestGADCEL">
+    <part name="payload" element="getADCelular:requestGADCEL"/>
+  </message>
+  <message name="responseGADCEL">
+    <part name="payload" element="getADCelular:responseGADCEL"/>
+  </message>
+  <message name="requestGADEM">
+    <part name="payload" element="getADEmail:requestGADEM"/>
+  </message>
+  <message name="responseGADEM">
+    <part name="payload" element="getADEmail:responseGADEM"/>
+  </message>
+  <message name="requestGADEX">
+    <part name="payload" element="getADExtension:requestGADEX"/>
+  </message>
+  <message name="responseGADEX">
+    <part name="payload" element="getADExtension:responseGADEX"/>
+  </message>
+  <message name="requestGADLG">
+    <part name="payload" element="getADLugar:requestGADLG"/>
+  </message>
+  <message name="responseGADLG">
+    <part name="payload" element="getADLugar:responseGADLG"/>
+  </message>
+  <message name="requestGADNC">
+    <part name="payload" element="getADNombreCompleto:requestGADNC"/>
+  </message>
+  <message name="responseGADNC">
+    <part name="payload" element="getADNombreCompleto:responseGADNC"/>
+  </message>
+  <message name="requestGADUN">
+    <part name="payload" element="getADUsername:requestGADUN"/>
+  </message>
+  <message name="responseGADUN">
+    <part name="payload" element="getADUsername:responseGADUN"/>
+  </message>
+  <message name="requestLDAI">
+    <part name="payload" element="listaDeptosActivosInactivos:requestLDAI"/>
+  </message>
+  <message name="responseLDAI">
+    <part name="payload" element="listaDeptosActivosInactivos:responseLDAI"/>
+  </message>
+  <message name="requestOD">
+    <part name="payload" element="obtenerDepartamento:requestOD"/>
+  </message>
+  <message name="responseOD">
+    <part name="payload" element="obtenerDepartamento:responseOD"/>
+  </message>
+  <message name="requestGADG">
+    <part name="payload" element="getADGrupos:requestGADG"/>
+  </message>
+  <message name="responseGADG">
+    <part name="payload" element="getADGrupos:responseGADG"/>
+  </message>
+  <message name="requestOTDT">
+    <part name="payload" element="obtenerTurnosDespachoTrenes:requestOTDT"/>
+  </message>
+  <message name="responseOTDT">
+    <part name="payload" element="obtenerTurnosDespachoTrenes:responseOTDT"/>
+  </message>
+  <portType name="EmpleadoWebService">
+    <operation name="buscarNombreDependencia">
+      <input message="tns:requestBND"/>
+      <output message="tns:responseBND"/>
+    </operation>
+    <operation name="buscarNombreDeptoActivosInactivos">
+      <input message="tns:requestBNDAI"/>
+      <output message="tns:responseBNDAI"/>
+    </operation>
+    <operation name="cadenaAprobacionEmpleado">
+      <input message="tns:requestCAE"/>
+      <output message="tns:responseCAE"/>
+    </operation>
+    <operation name="consultaIntendenteBussnpartn">
+      <input message="tns:requestCIB"/>
+      <output message="tns:responseCIB"/>
+    </operation>
+    <operation name="consultaListadoEmpleados">
+      <input message="tns:requestCLE"/>
+      <output message="tns:responseCLE"/>
+    </operation>
+    <operation name="consultarDepartamentos">
+      <input message="tns:requestCD"/>
+      <output message="tns:responseCD"/>
+    </operation>
+    <operation name="consultarGerenteEmpleado">
+      <input message="tns:requestCGE"/>
+      <output message="tns:responseCGE"/>
+    </operation>
+    <operation name="consultarInfoBasicaUsuario">
+      <input message="tns:requestCIBU"/>
+      <output message="tns:responseCIBU"/>
+    </operation>
+    <operation name="consultarInfoDepartamento">
+      <input message="tns:requestCID"/>
+      <output message="tns:responseCID"/>
+    </operation>
+    <operation name="consultarJefeEmpleado">
+      <input message="tns:requestCJE"/>
+      <output message="tns:responseCJE"/>
+    </operation>
+    <operation name="consultarJefesEmpleados">
+      <input message="tns:requestCJES"/>
+      <output message="tns:responseCJES"/>
+    </operation>
+    <operation name="consultarPadreoHijoDepartamento">
+      <input message="tns:requestCPOHD"/>
+      <output message="tns:responseCPOHD"/>
+    </operation>
+    <operation name="consultarPuestoEmpleado">
+      <input message="tns:requestCPE"/>
+      <output message="tns:responseCPE"/>
+    </operation>
+    <operation name="consultarRespDependencia">
+      <input message="tns:requestCRD"/>
+      <output message="tns:responseCRD"/>
+    </operation>
+    <operation name="consultarSuperintendenciaDivisionEmpleado">
+      <input message="tns:requestCSDE"/>
+      <output message="tns:responseCSDE"/>
+    </operation>
+    <operation name="consultarSuperintendenciasDivisionesDepto">
+      <input message="tns:requestCSDD"/>
+      <output message="tns:responseCSDD"/>
+    </operation>
+    <operation name="getADCedula">
+      <input message="tns:requestGADCED"/>
+      <output message="tns:responseGADCED"/>
+    </operation>
+    <operation name="getADCelular">
+      <input message="tns:requestGADCEL"/>
+      <output message="tns:responseGADCEL"/>
+    </operation>
+    <operation name="getADEmail">
+      <input message="tns:requestGADEM"/>
+      <output message="tns:responseGADEM"/>
+    </operation>
+    <operation name="getADExtension">
+      <input message="tns:requestGADEX"/>
+      <output message="tns:responseGADEX"/>
+    </operation>
+    <operation name="getADLugar">
+      <input message="tns:requestGADLG"/>
+      <output message="tns:responseGADLG"/>
+    </operation>
+    <operation name="getADNombreCompleto">
+      <input message="tns:requestGADNC"/>
+      <output message="tns:responseGADNC"/>
+    </operation>
+    <operation name="getADUsername">
+      <input message="tns:requestGADUN"/>
+      <output message="tns:responseGADUN"/>
+    </operation>
+    <operation name="listaDeptosActivosInactivos">
+      <input message="tns:requestLDAI"/>
+      <output message="tns:responseLDAI"/>
+    </operation>
+    <operation name="obtenerDepartamento">
+      <input message="tns:requestOD"/>
+      <output message="tns:responseOD"/>
+    </operation>
+    <operation name="getADGrupos">
+      <input message="tns:requestGADG"/>
+      <output message="tns:responseGADG"/>
+    </operation>
+    <operation name="obtenerTurnosDespachoTrenes">
+      <input message="tns:requestOTDT"/>
+      <output message="tns:responseOTDT"/>
+    </operation>
+  </portType>
+  <binding name="EmpleadoWebServiceSoapHttp" type="tns:EmpleadoWebService">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsp:PolicyReference xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" URI="#wss_username_token_service_policy" wsdl:required="false"/>
+    <operation name="buscarNombreDependencia">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="buscarNombreDeptoActivosInactivos">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="cadenaAprobacionEmpleado">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="consultaIntendenteBussnpartn">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="consultaListadoEmpleados">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="consultarDepartamentos">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="consultarGerenteEmpleado">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="consultarInfoBasicaUsuario">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="consultarInfoDepartamento">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="consultarJefeEmpleado">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="consultarJefesEmpleados">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="consultarPadreoHijoDepartamento">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="consultarPuestoEmpleado">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="consultarRespDependencia">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="consultarSuperintendenciaDivisionEmpleado">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="consultarSuperintendenciasDivisionesDepto">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="getADCedula">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="getADCelular">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="getADEmail">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="getADExtension">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="getADLugar">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="getADNombreCompleto">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="getADUsername">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="listaDeptosActivosInactivos">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="obtenerDepartamento">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="getADGrupos">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="obtenerTurnosDespachoTrenes">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+  </binding>
+  <service name="EmpleadoWebService">
+    <port name="Empleado" binding="tns:EmpleadoWebServiceSoapHttp">
+      <soap:address location="https://lmnsoa02:8111/EmpleadoBPMWS/Empleado"/>
+    </port>
+  </service>
+</definitions>

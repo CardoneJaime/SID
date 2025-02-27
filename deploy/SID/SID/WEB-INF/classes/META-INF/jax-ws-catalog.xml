@@ -1,0 +1,14 @@
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+  <system systemId="http://lmnapp72.cerrejon.com:7780/GeneralERPWS/GeneralERP?wsdl#%7Bhttp%3A%2F%2Fgeneralerpws%2F%7DGeneralERPWebService"
+          uri="http://lmnapp72.cerrejon.com:7780/GeneralERPWS/GeneralERP?wsdl"/>
+  <system systemId="http://lmnapp64.cerrejon.com:7779/CerrejonSB/GeneralERPProxy?WSDL#%7Bhttp%3A%2F%2Fgeneralerpws%2F%7DGeneralERPWebService"
+          uri="http://lmnapp64.cerrejon.com:7779/CerrejonSB/GeneralERPProxy?WSDL"/>
+  <system systemId="http://lmnapp64.cerrejon.com:7779/CerrejonSB/GeneralERPProxy?wsdl#%7Bhttp%3A%2F%2Fgeneralerpws%2F%7DGeneralERPWebService"
+          uri="http://lmnapp64.cerrejon.com:7779/CerrejonSB/GeneralERPProxy?wsdl"/>
+  <system systemId="http://lmnapp64.cerrejon.com:7780/GeneralERPWS/GeneralERP?wsdl#%7Bhttp%3A%2F%2Fgeneralerpws%2F%7DGeneralERPWebService"
+          uri="http://lmnapp64.cerrejon.com:7780/GeneralERPWS/GeneralERP?wsdl"/>
+  <system systemId="http://lmnsoa02.cerrejon.com:7112/GeneralERPWS/GeneralERP?WSDL#%7Bhttp%3A%2F%2Fgeneralerpws%2F%7DGeneralERPWebService"
+          uri="../generalerpws/GeneralERPWebService.wsdl"/>
+  <system systemId="http://lmnsoa02:7111/GeneralERPWS/GeneralERP?wsdl#%7Bhttp%3A%2F%2Fgeneralerpws%2F%7DGeneralERPWebService"
+          uri="http://lmnsoa02:7111/GeneralERPWS/GeneralERP?wsdl"/>
+</catalog>

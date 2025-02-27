@@ -1,0 +1,574 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<definitions xmlns="http://schemas.xmlsoap.org/wsdl/" xmlns:auditarMseaudEllipse="http://generalerpws/auditarMseaudEllipse" xmlns:buscarCentroCosto="http://generalerpws/buscarCentroCosto" xmlns:buscarPosicionesUsuario="http://generalerpws/buscarPosicionesUsuario" xmlns:consultacondicionesentregaPo="http://generalerpws/consultacondicionesentregaPo" xmlns:consultarTRM="http://generalerpws/consultarTRM" xmlns:enviarCorreo="http://generalerpws/enviarCorreo" xmlns:enviarCorreoAdjunto="http://generalerpws/enviarCorreoAdjunto" xmlns:enviarCorreoAdjuntos="http://generalerpws/enviarCorreoAdjuntos" xmlns:getADListaporNombre="http://generalerpws/getADListaporNombre" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:obtenerMantenimientosInstalacionesPorEquipo="http://generalerpws/obtenerMantenimientosInstalacionesPorEquipo" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:tns="http://generalerpws/" xmlns:validarPosicionArancelaria="http://generalerpws/validarPosicionArancelaria" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="GeneralERPWebService" targetNamespace="http://generalerpws/">
+  <wsp:Policy xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" wsu:Id="wss_username_token_service_policy">
+    <sp:SupportingTokens xmlns:sp="http://schemas.xmlsoap.org/ws/2005/07/securitypolicy">
+      <wsp:Policy>
+        <sp:UsernameToken sp:IncludeToken="http://schemas.xmlsoap.org/ws/2005/07/securitypolicy/IncludeToken/AlwaysToRecipient">
+          <wsp:Policy>
+            <sp:WssUsernameToken10/>
+          </wsp:Policy>
+        </sp:UsernameToken>
+      </wsp:Policy>
+    </sp:SupportingTokens>
+  </wsp:Policy>
+  <types>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="unqualified" targetNamespace="http://generalerpws/consultarTRM">
+      <xs:element name="request">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element maxOccurs="1" name="smonedainicial" type="string"/>
+            <xs:element maxOccurs="1" name="smonedafinal" type="string"/>
+            <xs:element maxOccurs="1" name="sfecha" type="string"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="response">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element maxOccurs="1" name="dotrm" type="double"/>
+            <xs:element maxOccurs="1" name="message">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element maxOccurs="1" name="icodigoerror" type="integer"/>
+                  <xs:element maxOccurs="1" name="smensajeerror" type="string"/>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="unqualified" targetNamespace="http://generalerpws/buscarCentroCosto">
+      <xs:element name="request">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element maxOccurs="1" minOccurs="0" name="scadenabusqueda" type="string"/>
+            <xs:element maxOccurs="1" minOccurs="0" name="scadenabusquedanumproyecto" type="string"/>
+            <xs:element maxOccurs="1" minOccurs="0" name="sordentrabajo" type="string"/>
+            <xs:element maxOccurs="1" minOccurs="0" name="sreferenciaequipo" type="string"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <element name="response">
+        <complexType>
+          <sequence>
+            <element name="data">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element maxOccurs="unbounded" minOccurs="0" name="centrocosto">
+                    <xs:complexType>
+                      <xs:sequence>
+                        <xs:element minOccurs="0" name="scodproyecto" type="xs:string"/>
+                        <xs:element minOccurs="0" name="scodcentrocosto" type="xs:string"/>
+                        <xs:element minOccurs="0" name="sdescripcion" type="xs:string"/>
+                      </xs:sequence>
+                    </xs:complexType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </element>
+            <element maxOccurs="1" name="message">
+              <complexType>
+                <sequence>
+                  <element name="icodigoerror" type="integer"/>
+                  <element minOccurs="0" name="smensajeerror" type="string"/>
+                </sequence>
+              </complexType>
+            </element>
+          </sequence>
+        </complexType>
+      </element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="unqualified" targetNamespace="http://generalerpws/buscarPosicionesUsuario">
+      <xs:element name="request">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="susuariored" type="xs:string"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="response">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element maxOccurs="unbounded" name="posicion">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element minOccurs="0" name="sposicion" type="xs:string"/>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="message">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="icodigoerror" type="xs:integer"/>
+                  <xs:element minOccurs="0" name="smensajeerror" type="xs:string"/>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="unqualified" targetNamespace="http://generalerpws/getADListaporNombre">
+      <xs:element name="request">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="sbusquedanombrecompleto" type="xs:string"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="response">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element maxOccurs="unbounded" minOccurs="0" name="datos">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element minOccurs="0" name="susername" type="xs:string"/>
+                  <xs:element minOccurs="0" name="snombrecompleto" type="xs:string"/>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="message">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="icodigoerror" type="xs:integer"/>
+                  <xs:element minOccurs="0" name="smensajeerror" type="xs:string"/>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="unqualified" targetNamespace="http://generalerpws/enviarCorreo">
+      <xs:element name="request">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="sremitente" type="xs:string"/>
+            <xs:element name="sasuntocorreo" type="xs:string"/>
+            <xs:element name="scontenido" type="xs:string"/>
+            <element maxOccurs="unbounded" minOccurs="0" name="sdestinatariospara" type="string"/>
+            <element maxOccurs="unbounded" minOccurs="0" name="sdestinatarioscopia" type="string"/>
+            <element maxOccurs="unbounded" minOccurs="0" name="sdestinatariosccarbon" type="string"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="response">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="message">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="icodigoerror" type="xs:integer"/>
+                  <xs:element minOccurs="0" name="smensajeerror" type="xs:string"/>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="unqualified" targetNamespace="http://generalerpws/consultacondicionesentregaPo">
+      <xs:element name="request">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="sopono" type="xs:string"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="response">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element maxOccurs="unbounded" minOccurs="0" name="centrega">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element minOccurs="0" name="sdelivlocation" type="xs:string"/>
+                  <xs:element minOccurs="0" name="stabledesc" type="xs:string"/>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="message">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="icodigoerror" type="xs:integer"/>
+                  <xs:element minOccurs="0" name="smensajeerror" type="xs:string"/>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="unqualified" targetNamespace="http://generalerpws/validarPosicionArancelaria">
+      <xs:element name="request">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="sposicionarancelaria" type="xs:string"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="response">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element minOccurs="0" name="bexisteposicion" type="xs:boolean"/>
+            <xs:element minOccurs="0" name="bexisteencatalogo" type="xs:boolean"/>
+            <xs:element name="message">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="icodigoerror" type="xs:int"/>
+                  <xs:element minOccurs="0" name="smensajeerror" type="xs:string"/>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="unqualified" targetNamespace="http://generalerpws/obtenerMantenimientosInstalacionesPorEquipo">
+      <xs:element name="request">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element maxOccurs="1" minOccurs="1" name="sequipo" type="string"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="response">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element maxOccurs="unbounded" minOccurs="0" name="mantenimiento">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element minOccurs="0" name="sordentrabajo" type="xs:string"/>
+                  <xs:element minOccurs="0" name="stipo" type="xs:string"/>
+                  <xs:element minOccurs="0" name="sdescripcion" type="xs:string"/>
+                  <xs:element minOccurs="0" name="sequipo" type="xs:string"/>
+                  <xs:element minOccurs="0" name="sfechaapertura" type="xs:string"/>
+                  <xs:element minOccurs="0" name="sfechaautorizacion" type="xs:string"/>
+                  <xs:element minOccurs="0" name="scentroresponsable" type="xs:string"/>
+                  <xs:element minOccurs="0" name="sestado" type="xs:string"/>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element maxOccurs="1" name="message">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element maxOccurs="1" name="icodigoerror" type="int"/>
+                  <xs:element maxOccurs="1" name="smensajeerror" type="string"/>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="unqualified" targetNamespace="http://generalerpws/enviarCorreoAdjunto">
+      <xs:element name="request">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="sremitente" type="xs:string"/>
+            <xs:element name="sasuntocorreo" type="xs:string"/>
+            <xs:element name="scontenido" type="xs:string"/>
+            <element maxOccurs="unbounded" minOccurs="0" name="sdestinatariospara" type="string"/>
+            <element maxOccurs="unbounded" minOccurs="0" name="sdestinatarioscopia" type="string"/>
+            <element maxOccurs="unbounded" minOccurs="0" name="sdestinatariosccarbon" type="string"/>
+            <element name="binombreAdjunto" type="base64Binary"/>
+            <element name="smimetypeAdjunto" type="string"/>
+            <element name="snombreAdjunto" type="string"/>
+            <element minOccurs="0" name="simportancia" type="int"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="response">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="message">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="icodigoerror" type="xs:integer"/>
+                  <xs:element minOccurs="0" name="smensajeerror" type="xs:string"/>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="unqualified" targetNamespace="http://generalerpws/enviarCorreoAdjuntos">
+      <xs:element name="request">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="sremitente" type="xs:string"/>
+            <xs:element name="sasuntocorreo" type="xs:string"/>
+            <xs:element name="scontenido" type="xs:string"/>
+            <element maxOccurs="unbounded" minOccurs="0" name="sdestinatariospara" type="string"/>
+            <element maxOccurs="unbounded" minOccurs="0" name="sdestinatarioscopia" type="string"/>
+            <element maxOccurs="unbounded" minOccurs="0" name="sdestinatariosccarbon" type="string"/>
+            <element maxOccurs="unbounded" minOccurs="0" name="binombreAdjunto" type="base64Binary"/>
+            <element maxOccurs="unbounded" minOccurs="0" name="smimetypeAdjunto" type="string"/>
+            <element maxOccurs="unbounded" minOccurs="0" name="snombreAdjunto" type="string"/>
+            <element minOccurs="0" name="simportancia" type="int"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="response">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="message">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="icodigoerror" type="xs:integer"/>
+                  <xs:element minOccurs="0" name="smensajeerror" type="xs:string"/>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </schema>
+    <schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:soap11-enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="unqualified" targetNamespace="http://generalerpws/auditarMseaudEllipse">
+      <xs:element name="request">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="suuid" type="xs:string"/>
+            <xs:element name="sauditreason" type="xs:string"/>
+            <xs:element name="sappendedAuditcomment" type="xs:string"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="response">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="message">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="icodigoerror" type="xs:integer"/>
+                  <xs:element minOccurs="0" name="smensajeerror" type="xs:string"/>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </schema>
+  </types>
+  <message name="request">
+    <part name="payload" element="consultarTRM:request"/>
+  </message>
+  <message name="response">
+    <part name="payload" element="consultarTRM:response"/>
+  </message>
+  <message name="request1">
+    <part name="payload" element="buscarCentroCosto:request"/>
+  </message>
+  <message name="response1">
+    <part name="payload" element="buscarCentroCosto:response"/>
+  </message>
+  <message name="request2">
+    <part name="payload" element="buscarPosicionesUsuario:request"/>
+  </message>
+  <message name="response2">
+    <part name="payload" element="buscarPosicionesUsuario:response"/>
+  </message>
+  <message name="request3">
+    <part name="payload" element="getADListaporNombre:request"/>
+  </message>
+  <message name="response3">
+    <part name="payload" element="getADListaporNombre:response"/>
+  </message>
+  <message name="request4">
+    <part name="payload" element="enviarCorreo:request"/>
+  </message>
+  <message name="response4">
+    <part name="payload" element="enviarCorreo:response"/>
+  </message>
+  <message name="request5">
+    <part name="payload" element="consultacondicionesentregaPo:request"/>
+  </message>
+  <message name="response5">
+    <part name="payload" element="consultacondicionesentregaPo:response"/>
+  </message>
+  <message name="request6">
+    <part name="payload" element="validarPosicionArancelaria:request"/>
+  </message>
+  <message name="response6">
+    <part name="payload" element="validarPosicionArancelaria:response"/>
+  </message>
+  <message name="request7">
+    <part name="payload" element="obtenerMantenimientosInstalacionesPorEquipo:request"/>
+  </message>
+  <message name="response7">
+    <part name="payload" element="obtenerMantenimientosInstalacionesPorEquipo:response"/>
+  </message>
+  <message name="request8">
+    <part name="payload" element="enviarCorreoAdjunto:request"/>
+  </message>
+  <message name="response8">
+    <part name="payload" element="enviarCorreoAdjunto:response"/>
+  </message>
+  <message name="request10">
+    <part name="payload" element="enviarCorreoAdjuntos:request"/>
+  </message>
+  <message name="response10">
+    <part name="payload" element="enviarCorreoAdjuntos:response"/>
+  </message>
+  <message name="request9">
+    <part name="payload" element="auditarMseaudEllipse:request"/>
+  </message>
+  <message name="response9">
+    <part name="payload" element="auditarMseaudEllipse:response"/>
+  </message>
+  <portType name="GeneralERPWebService">
+    <operation name="consultarTRM">
+      <input message="tns:request"/>
+      <output message="tns:response"/>
+    </operation>
+    <operation name="buscarCentroCosto">
+      <input message="tns:request1"/>
+      <output message="tns:response1"/>
+    </operation>
+    <operation name="buscarPosicionesUsuario">
+      <input message="tns:request2"/>
+      <output message="tns:response2"/>
+    </operation>
+    <operation name="getADListaporNombre">
+      <input message="tns:request3"/>
+      <output message="tns:response3"/>
+    </operation>
+    <operation name="enviarCorreo">
+      <input message="tns:request4"/>
+      <output message="tns:response4"/>
+    </operation>
+    <operation name="consultacondicionesentregaPo">
+      <input message="tns:request5"/>
+      <output message="tns:response5"/>
+    </operation>
+    <operation name="validarPosicionArancelaria">
+      <input message="tns:request6"/>
+      <output message="tns:response6"/>
+    </operation>
+    <operation name="obtenerMantenimientosInstalacionesPorEquipo">
+      <input message="tns:request7"/>
+      <output message="tns:response7"/>
+    </operation>
+    <operation name="enviarCorreoAdjunto">
+      <input message="tns:request8"/>
+      <output message="tns:response8"/>
+    </operation>
+    <operation name="enviarCorreoAdjuntos">
+      <input message="tns:request10"/>
+      <output message="tns:response10"/>
+    </operation>
+    <operation name="auditarMseaudEllipse">
+      <input message="tns:request9"/>
+      <output message="tns:response9"/>
+    </operation>
+  </portType>
+  <binding name="GeneralERPWebServiceSoapHttp" type="tns:GeneralERPWebService">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsp:PolicyReference xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" URI="#wss_username_token_service_policy" wsdl:required="false"/>
+    <operation name="consultarTRM">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="buscarCentroCosto">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="buscarPosicionesUsuario">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="getADListaporNombre">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="enviarCorreo">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="consultacondicionesentregaPo">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="validarPosicionArancelaria">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="obtenerMantenimientosInstalacionesPorEquipo">
+      <soap:operation soapAction=""/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="enviarCorreoAdjunto">
+      <soap:operation/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="enviarCorreoAdjuntos">
+      <soap:operation/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+    <operation name="auditarMseaudEllipse">
+      <soap:operation/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+  </binding>
+  <service name="GeneralERPWebService">
+    <port name="GeneralERP" binding="tns:GeneralERPWebServiceSoapHttp">
+      <soap:address location="https://lmnsoa02.cerrejon.com:8111/GeneralERPWS/GeneralERP"/>
+    </port>
+  </service>
+</definitions>

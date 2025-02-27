@@ -1,0 +1,10 @@
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+  
+  
+  <system systemId="https://lmnsoa02.cerrejon.com:8111/GeneralERPWS/GeneralERP?wsdl#%7Bhttp%3A%2F%2Fgeneralerpws%2F%7DGeneralERPWebService"
+          uri="../generalerpws/GeneralERPWebService.wsdl"/>
+  <system systemId="http://lmnsoa02:7112/GeneralERPWS/GeneralERP?wsdl#%7Bhttp%3A%2F%2Fgeneralerpws%2F%7DGeneralERPWebService"
+          uri="../generalerpws/GeneralERPWebService.wsdl"/>
+  <system systemId="https://lmnsoa02:8111/EmpleadoBPMWS/Empleado?WSDL#%7Bhttp%3A%2F%2Fempleadobpmws%2F%7DEmpleadoWebService"
+          uri="../empleadobpmws/EmpleadoWebService.wsdl"/>
+</catalog>

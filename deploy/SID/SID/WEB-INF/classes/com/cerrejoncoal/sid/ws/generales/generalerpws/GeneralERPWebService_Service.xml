@@ -1,0 +1,26 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<oracle-webservice-clients xmlns:ns2="http://java.sun.com/xml/ns/javaee">
+   <webservice-client>
+      <service-qname localpart="GeneralERPWebService" namespaceURI="http://generalerpws/"/>
+      <port-info>
+         <wsdl-port localpart="GeneralERP" namespaceURI="http://generalerpws/"/>
+         <runtime/>
+         <policy-references>
+            <policy-reference uri="oracle/wss_username_token_client_policy" category="security"/>
+         </policy-references>
+         <operations>
+            <operation name="consultarTRM"/>
+            <operation name="buscarCentroCosto"/>
+            <operation name="buscarPosicionesUsuario"/>
+            <operation name="getADListaporNombre"/>
+            <operation name="enviarCorreo"/>
+            <operation name="consultacondicionesentregaPo"/>
+            <operation name="validarPosicionArancelaria"/>
+            <operation name="obtenerMantenimientosInstalacionesPorEquipo"/>
+            <operation name="enviarCorreoAdjunto"/>
+            <operation name="enviarCorreoAdjuntos"/>
+            <operation name="auditarMseaudEllipse"/>
+         </operations>
+      </port-info>
+   </webservice-client>
+</oracle-webservice-clients>

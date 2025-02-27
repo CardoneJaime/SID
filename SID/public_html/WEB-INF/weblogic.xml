@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'windows-1252'?>
+<weblogic-web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  xsi:schemaLocation="http://xmlns.oracle.com/weblogic/weblogic-web-app http://xmlns.oracle.com/weblogic/weblogic-web-app/1.1/weblogic-web-app.xsd"
+                  xmlns="http://xmlns.oracle.com/weblogic/weblogic-web-app">
+<!-- 
+    <security-role-assignment>
+        <role-name>authusers</role-name>
+        <principal-name>everyone</principal-name>
+    </security-role-assignment>
+    
+    <jsp-descriptor>
+        <page-check-seconds>-1</page-check-seconds>
+        <precompile>true</precompile>
+        <compress-html-template>true</compress-html-template>
+    </jsp-descriptor>
+ -->
+ 
+    <context-root>/AppsCerrejon/sid</context-root>
+                  
+</weblogic-web-app>

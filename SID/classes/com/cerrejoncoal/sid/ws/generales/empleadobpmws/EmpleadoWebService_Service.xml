@@ -1,0 +1,42 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<oracle-webservice-clients xmlns:ns0="http://java.sun.com/xml/ns/javaee">
+   <webservice-client>
+      <service-qname namespaceURI="http://empleadobpmws/" localpart="EmpleadoWebService"/>
+      <port-info>
+         <wsdl-port namespaceURI="http://empleadobpmws/" localpart="Empleado"/>
+         <runtime/>
+         <policy-references>
+            <policy-reference category="security" uri="oracle/wss_username_token_client_policy"/>
+         </policy-references>
+         <operations>
+            <operation name="buscarNombreDependencia"/>
+            <operation name="buscarNombreDeptoActivosInactivos"/>
+            <operation name="cadenaAprobacionEmpleado"/>
+            <operation name="consultaIntendenteBussnpartn"/>
+            <operation name="consultaListadoEmpleados"/>
+            <operation name="consultarDepartamentos"/>
+            <operation name="consultarGerenteEmpleado"/>
+            <operation name="consultarInfoBasicaUsuario"/>
+            <operation name="consultarInfoDepartamento"/>
+            <operation name="consultarJefeEmpleado"/>
+            <operation name="consultarJefesEmpleados"/>
+            <operation name="consultarPadreoHijoDepartamento"/>
+            <operation name="consultarPuestoEmpleado"/>
+            <operation name="consultarRespDependencia"/>
+            <operation name="consultarSuperintendenciaDivisionEmpleado"/>
+            <operation name="consultarSuperintendenciasDivisionesDepto"/>
+            <operation name="getADCedula"/>
+            <operation name="getADCelular"/>
+            <operation name="getADEmail"/>
+            <operation name="getADExtension"/>
+            <operation name="getADLugar"/>
+            <operation name="getADNombreCompleto"/>
+            <operation name="getADUsername"/>
+            <operation name="listaDeptosActivosInactivos"/>
+            <operation name="obtenerDepartamento"/>
+            <operation name="getADGrupos"/>
+            <operation name="obtenerTurnosDespachoTrenes"/>
+         </operations>
+      </port-info>
+   </webservice-client>
+</oracle-webservice-clients>
